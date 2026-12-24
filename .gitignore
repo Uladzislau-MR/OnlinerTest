@@ -40,3 +40,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+### IDE, test reports and logs ###
+.idea/
+allure-results/
+*.log
